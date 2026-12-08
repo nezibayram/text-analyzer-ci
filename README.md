@@ -1,6 +1,6 @@
 # ⚙️ Text Analyzer – Open Source & CI/CD Pipeline
 
-![CI/CD Pipeline](https://github.com)
+![CI/CD Pipeline](https://github.com{USER}/text-analyzer-ci/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://shields.io)
 ![Python 3.11](https://shields.io)
 
@@ -33,7 +33,7 @@ text-analyzer-ci/
 ## 💻 Local Setup & Testing
 
 ```bash
-git clone https://github.com
+git clone https://github.com{USER}/text-analyzer-ci.git
 cd text-analyzer-ci
 pip install pytest flake8
 flake8 src tests --max-line-length=88
