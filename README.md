@@ -1,8 +1,8 @@
 # ⚙️ Text Analyzer – Open Source & CI/CD Pipeline
 
-![CI/CD Pipeline](https://github.com{USER}/text-analyzer-ci/actions/workflows/ci.yml/badge.svg)
-![License: MIT](https://shields.io)
-![Python 3.11](https://shields.io)
+![CI/CD Pipeline](https://https://github.com/actions/workflows/ci.yml/badge.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)
 
 A clean, modular Python utility demonstrating modern **DevOps**, **Continuous Integration / Continuous Deployment (CI/CD)**, and **Open-Source** best practices using **GitHub Actions**.
 
