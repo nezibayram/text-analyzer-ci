@@ -1,6 +1,6 @@
 # ⚙️ Text Analyzer – Open Source & CI/CD Pipeline
 
-![CI/CD Pipeline](https://shields.io)
+![CI/CD Pipeline](https://shields.io/github/actions/workflow/status/nezibayram/text-analyzer-ci/ci.yml?branch=main&label=CI%2FCD%20Pipeline)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)
 
